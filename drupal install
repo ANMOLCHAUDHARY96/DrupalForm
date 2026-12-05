@@ -7,7 +7,7 @@
 4 sudo chmod a+w /var/www/html/drupal/sites/default/settings.php
 
 
-5 for clean urls
+5 for clean urls.
 
 
 Enable apache mode rewrite     chalo in 00 vala folder -
